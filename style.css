@@ -1,0 +1,38 @@
+#container{
+    text-align: center;
+    font-size: 1.5em;
+    font-family: 'Times New Roman', Times, serif;
+    margin: 50px;
+    
+
+}
+
+button{
+    font-size: large;
+    border-color: blue;
+    background-color: rgb(76, 76, 235);
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-left: 20px;
+
+    
+}
+
+button:hover{
+    background-color: aqua;
+
+}
+
+input{
+    font-size: large;
+    font-weight: bold;
+
+}
+
+#diceImages img{
+    width: 50px;
+    height: 50px;
+    margin: 5px;
+
+}
